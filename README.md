@@ -11,11 +11,11 @@ Exception handling
 An exception is an event that interrupts the normal flow of a program. Java handles exceptions with try, catch, finally, throw and throws. Code that may fail goes in a try block, a matching catch block handles the error, and a finally block always runs, so it is a good place for clean-up or a closing message.
 In the program, the opening balance is read with a Scanner. If the user types text instead of a number, nextDouble() throws an InputMismatchException, which is caught so the user can try again:
 
-'try {
+'''try {
     opening = sc.nextDouble();
 } catch (InputMismatchException e) {
     System.out.println("Invalid input: please enter a number.");
     sc.nextLine(); // discard the bad token
 } finally {
     System.out.println("Thank you for using the Bank Account System.");
-}'
+}'''
